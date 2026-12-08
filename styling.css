@@ -1,0 +1,14 @@
+.header{
+    background-color: blue;
+    height: 50px;
+}
+h1{
+    color: aquamarine;
+    float: left;
+    font-size: large;
+    padding-left: 30px;
+}
+span{
+    color: white;
+   
+}
